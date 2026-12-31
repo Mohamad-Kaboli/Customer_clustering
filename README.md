@@ -18,13 +18,15 @@ By executing a robust **K-Means clustering** framework, we segmented the custome
 ---
 
 ## 🏗️ Architecture & Analytical Pipeline
+```
+mermaid
 flowchart LR
 A[Raw Customer Data] --> B[Winsorizing & Scaling]
 B --> C[K-Means Clustering K=6]
 C --> D[Persona Profiling]
 D --> E[Random Forest Classifier]
 E --> F[Serialized Model .pkl]
-
+```
 
 
 ## ⚙️ 1. Preprocessing & Feature Engineering
@@ -70,10 +72,12 @@ Clustering is inherently descriptive. To make it **operational**, a Random Fores
 * **Boundary Handling:** Excels at resolving complex, non-linear boundaries across the multi-dimensional feature space.
 
 ### Feature Importance Analysis
-```text
+``` 
+text
 Annual Income (k$)     ████████████████████ 35.14%
 Spending Score (1-100) ███████████████████▍ 34.25%
 Age                    █████████████████▌   30.60%
+```
 
 > **Analytical Takeaway:** The evenly balanced weights demonstrate that customer behavior is fundamentally multi-dimensional. Relying strictly on financial capabilities (Income/Spending) ignores the transformative effect of generational cohort habits (`Age` ~ 30.6%).
 
