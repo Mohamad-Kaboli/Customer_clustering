@@ -82,7 +82,7 @@ Age                    █████████████████▌   
 ---
 
 ## 🚀 5. Deployment & Future Enhancements
-
+ 
 * **Serialized Artifacts:** The trained classifier is exported as `customer_segmentation_rf_model.pkl`.
 * **CRM / Streamlit Integration:** Deploying a micro-dashboard where sales reps input customer metrics and receive real-time persona assignments.
 * **Causal A/B Testing:** Designing persona-specific marketing copy to measure incremental lift in conversion rates.
