@@ -18,8 +18,7 @@ By executing a robust **K-Means clustering** framework, we segmented the custome
 ---
 
 ## 🏗️ Architecture & Analytical Pipeline
-```
-mermaid
+```mermaid
 flowchart LR
 A[Raw Customer Data] --> B[Winsorizing & Scaling]
 B --> C[K-Means Clustering K=6]
