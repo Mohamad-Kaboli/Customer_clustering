@@ -71,8 +71,7 @@ Clustering is inherently descriptive. To make it **operational**, a Random Fores
 * **Boundary Handling:** Excels at resolving complex, non-linear boundaries across the multi-dimensional feature space.
 
 ### Feature Importance Analysis
-``` 
-text
+``` text
 Annual Income (k$)     ████████████████████ 35.14%
 Spending Score (1-100) ███████████████████▍ 34.25%
 Age                    █████████████████▌   30.60%
@@ -90,6 +89,3 @@ Age                    █████████████████▌   
 
 ---
 *Developed by [Mohamad Kaboli](https://github.com/Mohamad-Kaboli) — Data Analyst & Industrial Engineer.*
-
-D --> E[Random Forest Classifier]
-E --> F[Serialized Model .pkl]
