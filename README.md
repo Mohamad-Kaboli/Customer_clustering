@@ -23,6 +23,9 @@ flowchart LR
 A[Raw Customer Data] --> B[Winsorizing & Scaling]
 B --> C[K-Means Clustering K=6]
 C --> D[Persona Profiling]
+D --> E[Random Forest Classifier]
+E --> F[Serialized Model .pkl]
+
 
 ## ⚙️ 1. Preprocessing & Feature Engineering
 
