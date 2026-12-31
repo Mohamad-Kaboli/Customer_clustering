@@ -18,13 +18,13 @@ By executing a robust **K-Means clustering** framework, we segmented the custome
 ---
 
 ## 🏗️ Architecture & Analytical Pipeline
-```mermaid
 flowchart LR
 A[Raw Customer Data] --> B[Winsorizing & Scaling]
 B --> C[K-Means Clustering K=6]
 C --> D[Persona Profiling]
 D --> E[Random Forest Classifier]
 E --> F[Serialized Model .pkl]
+
 
 
 ## ⚙️ 1. Preprocessing & Feature Engineering
